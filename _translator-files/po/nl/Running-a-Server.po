@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-03-21 19:09+0000\n"
+"PO-Revision-Date: 2026-07-21 20:50+0000\n"
 "Last-Translator: Henk De Groot <weblate@hdegroot.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: lang
 #: ../wiki/en/Running-a-Server.md:1
@@ -509,16 +509,6 @@ msgstr "Om je te registreren bij een van de adresboeken die in de Jamulus client
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:195
 #, fuzzy, no-wrap
-#| msgid ""
-#| "| Genre |   `hostname:port`  |\n"
-#| "|-----------|------------------|\n"
-#| "|**Any Genre 1** |`anygenre1.jamulus.io:22124`|\n"
-#| "|**Any Genre 2** |`anygenre2.jamulus.io:22224`|\n"
-#| "|**Any Genre 3** |`anygenre3.jamulus.io:22624`|\n"
-#| "|**Genre Rock** |`rock.jamulus.io:22424`|\n"
-#| "|**Genre Jazz** |`jazz.jamulus.io:22324`|\n"
-#| "|**Genre Classical/Folk** |`classical.jamulus.io:22524`|\n"
-#| "|**Genre Choral/Barbershop** |`choral.jamulus.io:22724`|\n"
 msgid ""
 "| Genre |   `hostname:port`  |\n"
 "|-----------|------------------|\n"
@@ -532,13 +522,13 @@ msgid ""
 msgstr ""
 "| Genre |   `hostnaam:port`           |\n"
 "|-----------|------------------|\n"
-"|**Ieder Genre 1** |`anygenre1.jamulus.io:22124`|\n"
-"|**Ieder Genre 2** |`anygenre2.jamulus.io:22224`|\n"
-"|**Ieder Genre 3** |`anygenre3.jamulus.io:22624`|\n"
-"|**Genre Rock** |`rock.jamulus.io:22424`|\n"
-"|**Genre Jazz** |`jazz.jamulus.io:22324`|\n"
-"|**Genre Klassiek/Folk** |`classical.jamulus.io:22524`|\n"
-"|**Genre Koor/Barbershop** |`choral.jamulus.io:22724`|\n"
+"|**Ieder Genre 1** |`anygenre1.jamulus.app:22124`|\n"
+"|**Ieder Genre 2** |`anygenre2.jamulus.app:22224`|\n"
+"|**Ieder Genre Azië** |`asia.jamulus.app:22624`|\n"
+"|**Genre Rock** |`rock.jamulus.app:22424`|\n"
+"|**Genre Jazz** |`jazz.jamulus.app:22324`|\n"
+"|**Genre Klassiek/Folk** |`classical.jamulus.app:22524`|\n"
+"|**Genre Koor/Barbershop** |`choral.jamulus.app:22724`|\n"
 
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:197
@@ -745,15 +735,14 @@ msgstr "Start de grafische gebruikersinterface van de Jamulus server in de gemin
 #. type: Title #####
 #: ../wiki/en/Running-a-Server.md:261
 #, fuzzy, no-wrap
-#| msgid "`--norecord`"
 msgid "`--noraw`"
-msgstr "`--norecord`"
+msgstr "`--noraw`"
 
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:263
 #, no-wrap
 msgid "Disable raw audio transmission. For bandwidth limited server connections like slow home connections < 10MBit upstream\n"
-msgstr ""
+msgstr "Schakel onbewerkte audiotransmissie uit. Voor serververbindingen met beperkte bandbreedte, zoals trage thuisverbindingen (< 10 Mbit/s upstream).\n"
 
 #. type: Title ###
 #: ../wiki/en/Running-a-Server.md:264

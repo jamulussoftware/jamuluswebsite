@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-02-03 21:53+0000\n"
+"PO-Revision-Date: 2026-07-21 20:50+0000\n"
 "Last-Translator: Henk De Groot <weblate@hdegroot.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: lang
 #: ../wiki/en/Server-Bandwidth.md:1
@@ -52,10 +52,8 @@ msgstr "Audio bandbreedte"
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:16
-#, fuzzy
-#| msgid "The audio settings have an impact on the required network bandwidth. The table below summarises network requirements with respect to the configuration of: * Channels : stereo/mono * Quality : high/medium/low * Audio buffer duration : 2.67 ms, 5.33 ms, 10.67 ms, 21.33 ms"
 msgid "The audio settings have an impact on the required network bandwidth. The table below summarises network requirements with respect to the configuration of: * Channels : stereo/mono * Quality : max/high/medium/low * Audio buffer duration : 2.67 ms (64 samples), 5.33 ms (128 samples), 10.67 ms (256 samples)"
-msgstr "De audio-instellingen hebben invloed op de benodigde netwerkbandbreedte. De onderstaande tabel geeft een overzicht van de netwerkvereisten met betrekking tot de configuratie van: * Kanalen : stereo/mono * Kwaliteit : hoog/normaal/laag * Audio buffer duur : 2.67 ms, 5.33 ms, 10.67 ms, 21.33 ms"
+msgstr "De audio-instellingen hebben invloed op de benodigde netwerkbandbreedte. De onderstaande tabel geeft een overzicht van de netwerkvereisten met betrekking tot de configuratie van: * Kanalen : stereo/mono * Kwaliteit : max/hoog/normaal/laag * Audio buffer duur : 2,67 ms (64 samples), 5,33 ms (128 samples), 10,67 ms (256 samples)"
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:21
@@ -64,16 +62,7 @@ msgstr "Met de volgende eenheden * ms : milliseconden * Kbit/s : Kilobits per se
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:32
-#, fuzzy, no-wrap
-#| msgid ""
-#| "| Channels  | Quality | Bandwidth (for buffer : 2.67 ms) |  Bandwidth (for buffer : 5.33 ms) | Bandwidth (for buffer : 10.67 ms) | Bandwidth (for buffer : 21.33 ms) |\n"
-#| "| --------- | ------ | -------- | -------- | -------- | -------- |\n"
-#| "| Stereo    | High   | 894 Kbit/s | 657 Kbit/s | 541 Kbit/s | 483 Kbit/s |\n"
-#| "| Stereo    | Medium | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s |\n"
-#| "| Stereo    | Low    | 606 Kbit/s | 372 Kbit/s | 256 Kbit/s | 198 Kbit/s |\n"
-#| "| Mono      | High   | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s 8|\n"
-#| "| Mono      | Medium | 594 Kbit/s | 366 Kbit/s | 250 Kbit/s | 192 Kbit/s |\n"
-#| "| Mono      | Low    | 534 Kbit/s | 306 Kbit/s | 190 Kbit/s | 132 Kbit/s |\n"
+#, no-wrap
 msgid ""
 "| Channels  | Quality | Bandwidth (for buffer : 2.67 ms) |  Bandwidth (for buffer : 5.33 ms) | Bandwidth (for buffer : 10.67 ms) |\n"
 "| --------- | ------ | -------- | -------- | -------- |\n"
@@ -86,14 +75,16 @@ msgid ""
 "| Mono      | Medium | 600 Kbit/s  | 369 Kbit/s  | 253 Kbit/s  |\n"
 "| Mono      | Low    | 540 Kbit/s  | 309 Kbit/s  | 193 Kbit/s  |\n"
 msgstr ""
-"|Kanalen   | Kwaliteit | Bandbreedte (voor buffer : 2.67 ms) |  Bandbreedte (voor buffer : 5.33 ms) | Bandbreedte (voor buffer : 10.67 ms) | Bandbreedte (voor buffer : 21.33 ms) |\n"
-"| --------- | -------- | -------- | -------- | -------- | -------- |\n"
-"| Stereo    | Hoog     | 894 Kbit/s | 657 Kbit/s | 541 Kbit/s | 483 Kbit/s |\n"
-"| Stereo    | Normaal  | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s |\n"
-"| Stereo    | Laag     | 606 Kbit/s | 372 Kbit/s | 256 Kbit/s | 198 Kbit/s |\n"
-"| Mono      | Hoog     | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s |\n"
-"| Mono      | Normaal  | 594 Kbit/s | 366 Kbit/s | 250 Kbit/s | 192 Kbit/s |\n"
-"| Mono      | Laag     | 534 Kbit/s | 306 Kbit/s | 190 Kbit/s | 132 Kbit/s |\n"
+"|Kanalen   | Kwaliteit | Bandbreedte (voor buffer : 2.67 ms) |  Bandbreedte (voor buffer : 5.33 ms) | Bandbreedte (voor buffer : 10.67 ms) |\n"
+"| --------- | -------- | -------- | -------- | -------- |\n"
+"| Stereo    | Max    | 2004 Kbit/s | 1770 Kbit/s | 1654 Kbit/s |\n"
+"| Stereo    | Hoog     | 906 Kbit/s | 729 Kbit/s | 613 Kbit/s |\n"
+"| Stereo    | Normaal  | 678 Kbit/s | 447 Kbit/s | 331 Kbit/s |\n"
+"| Stereo    | Laag     | 612 Kbit/s | 375 Kbit/s | 259 Kbit/s |\n"
+"| Mono      | Max    | 1236 Kbit/s | 1002 Kbit/s | 886 Kbit/s  |\n"
+"| Mono      | Hoog     | 683 Kbit/s | 480 Kbit/s | 364 Kbit/s |\n"
+"| Mono      | Normaal  | 600 Kbit/s | 369 Kbit/s | 253 Kbit/s |\n"
+"| Mono      | Laag     | 540 Kbit/s | 309 Kbit/s | 193 Kbit/s |\n"
 
 #. type: Title ##
 #: ../wiki/en/Server-Bandwidth.md:33
