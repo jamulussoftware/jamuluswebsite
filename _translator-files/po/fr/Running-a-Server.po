@@ -7,18 +7,19 @@
 # Julien Taverna <jujudusud@gmail.com>, 2023, 2026.
 # ann0see <20726856+ann0see@users.noreply.github.com>, 2023.
 # Olivier Humbert <trebmuh@librazik.org>, 2025, 2026.
+# Nioh <niohiguess@mailfence.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-02-03 21:53+0000\n"
-"Last-Translator: Julien Taverna <jujudusud@gmail.com>\n"
+"PO-Revision-Date: 2026-08-30 08:51+0000\n"
+"Last-Translator: Olivier Humbert <trebmuh@librazik.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/jamulus/running-a-server/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 "X-Language: fr_FR\n"
 "X-Source-Language: en_150\n"
 
@@ -481,17 +482,7 @@ msgstr "Pour vous enregistrer dans l'un des annuaires intégrés au client Jamul
 
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:185
-#, fuzzy, no-wrap
-#| msgid ""
-#| "| Genre |   `hostname:port`  |\n"
-#| "|-----------|------------------|\n"
-#| "|**Any Genre 1** |`anygenre1.jamulus.io:22124`|\n"
-#| "|**Any Genre 2** |`anygenre2.jamulus.io:22224`|\n"
-#| "|**Any Genre 3** |`anygenre3.jamulus.io:22624`|\n"
-#| "|**Genre Rock** |`rock.jamulus.io:22424`|\n"
-#| "|**Genre Jazz** |`jazz.jamulus.io:22324`|\n"
-#| "|**Genre Classical/Folk** |`classical.jamulus.io:22524`|\n"
-#| "|**Genre Choral/Barbershop** |`choral.jamulus.io:22724`|\n"
+#, no-wrap
 msgid ""
 "| Genre |   `hostname:port`  |\n"
 "|-----------|------------------|\n"
@@ -505,13 +496,13 @@ msgid ""
 msgstr ""
 "| Genre |   `hostname:port`  |\n"
 "|-----------|------------------|\n"
-"|**Tout genre 1** |`anygenre1.jamulus.io:22124`|\n"
-"|**Tout genre 2** |`anygenre2.jamulus.io:22224`|\n"
-"|**Tout genre 3** |`anygenre3.jamulus.io:22624`|\n"
-"|**Genre Rock** |`rock.jamulus.io:22424`|\n"
-"|**Genre Jazz** |`jazz.jamulus.io:22324`|\n"
-"|**Genre Classique/Folk** |`classical.jamulus.io:22524`|\n"
-"|**Genre Chorale/Barbershop** |`choral.jamulus.io:22724`|\n"
+"|**Tout genre 1** |`anygenre1.jamulus.app:22124`|\n"
+"|**Tout genre 2** |`anygenre2.jamulus.app:22224`|\n"
+"|**Tout genre Asia** |`asia.jamulus.app:22624`|\n"
+"|**Genre Rock** |`rock.jamulus.app:22424`|\n"
+"|**Genre Jazz** |`jazz.jamulus.app:22324`|\n"
+"|**Genre Classique/Folk** |`classical.jamulus.app:22524`|\n"
+"|**Genre Chorale/Barbershop** |`choral.jamulus.app:22724`|\n"
 
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:187
@@ -717,16 +708,15 @@ msgstr "Démarrez l'interface utilisateur graphique du serveur Jamulus dans l'é
 
 #. type: Title #####
 #: ../wiki/en/Running-a-Server.md:251
-#, fuzzy, no-wrap
-#| msgid "`--norecord`"
+#, no-wrap
 msgid "`--noraw`"
-msgstr "`--norecord`"
+msgstr "`--noraw`"
 
 #. type: Plain text
 #: ../wiki/en/Running-a-Server.md:253
 #, no-wrap
 msgid "Disable raw audio transmission. For bandwidth limited server connections like slow home connections < 10MBit upstream\n"
-msgstr ""
+msgstr "Désactiver la transmission audio brute. Pour des connexions au serveur à bande passante limitée, comme les connexions domestiques lentes (< 10 Mbit en débit montant)\n"
 
 #. type: Title ###
 #: ../wiki/en/Running-a-Server.md:254
