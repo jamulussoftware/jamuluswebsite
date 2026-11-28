@@ -2,10 +2,11 @@
 # Copyright (C) YEAR Free Software Foundation, Inc.
 # This file is distributed under the same license as the PACKAGE package.
 # vanapro1 <law820314@gmail.com>, 2025, 2026.
+# Andrei Stepanov <adem4ik@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-02-03 21:56+0000\n"
+"PO-Revision-Date: 2026-08-01 13:27+0000\n"
 "Last-Translator: vanapro1 <law820314@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ru\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #. type: Plain text
 #: ../wiki/en/Include-Client-Commands.md:6
@@ -26,23 +27,9 @@ msgid ""
 "|<nobr> `--ctrlmidich` </nobr>| MIDI channel to listen on, Jamulus control + MIDI control number and count of consecutive CC numbers (or Jamulus channels), pick-up mode, device selection option. Format: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` See [Tips & Tricks](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers). |\n"
 "|<nobr> `--clientname` </nobr>| Window title and JACK client name |\n"
 msgstr ""
-
-#~ msgid "`-M` or `--mutestream` Prevent others on a server from hearing what I play"
-#~ msgstr "`-M` или `--mutestream` Запретить другим на сервере слышать то, что я играю"
-
-#~ msgid "`--mutemyown` Prevent me from hearing what I play in the server mix (headless only)"
-#~ msgstr "`--mutemyown` Запрещает мне слышать то, что я играю в миксе сервера (только для headless)"
-
-#~ msgid "`-j` or `--nojackconnect` Disable auto JACK connections"
-#~ msgstr "`-j` or `--nojackconnect` Отключение автоматического подключения JACK"
-
-#, fuzzy
-#~| msgid "`--ctrlmidich` MIDI channel to listen on, Jamulus control + MIDI control number and count of consecutive CC numbers (or Jamulus channels), device selection option. Format: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;dDeviceName]` See [Tips & Tricks](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers)."
-#~ msgid "`--ctrlmidich` MIDI channel to listen on, Jamulus control + MIDI control number and count of consecutive CC numbers (or Jamulus channels), pick-up mode, device selection option. Format: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` See [Tips & Tricks](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers)."
-#~ msgstr "`--ctrlmidich` MIDI-канал для прослушивания, управление Jamulus + номер MIDI-управления и счетчик последовательных номеров CC (или каналов Jamulus), возможность выбора устройства. Формат: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;dDeviceName]` См. раздел [Советы и приемы](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers)."
-
-#~ msgid "`--clientname` Window title and JACK client name"
-#~ msgstr "`--clientname` Заголовок окна и имя клиента JACK"
-
-#~ msgid "`-c` or `--connect` Connect to given server address on startup, format `address[:port]`"
-#~ msgstr "`-c` или `--connect` Подключение к заданному адресу сервера при запуске, формат `адрес[:порт]`"
+"|<nobr> `-M` или `--mutestream` </nobr>| Запретить другим на сервере слышать то, что я играю |\n"
+"|<nobr> `--mutemyown` </nobr>| Запрещает мне слышать то, что я играю в миксе сервера (только для headless) |\n"
+"|<nobr> `-c` или `--connect` </nobr>| подключение к указанному адресу сервера при запуске, формат `адрес[:порт]`. Опция `-c` осуществляет прямое подключение, поэтому порт сервера должен быть уже доступен с вашего компьютера — оператору сервера, возможно, потребуется открыть этот порт в маршрутизаторе, облачном брандмауэре/группе безопасности и/или брандмауэре ОС. (При выборе сервера из списка каталога в графическом интерфейсе порт открывается автоматически; при использовании параметра `-c` порт не открывается, независимо от того, присутствует ли сервер в списке.) |\n"
+"|<nobr> `-j` or `--nojackconnect` </nobr>| Отключение автоматического подключения JACK |\n"
+"|<nobr> `--ctrlmidich` </nobr>| MIDI-канал для прослушивания, элемент управления Jamulus + номер MIDI-управления и количество последовательных номеров CC (или каналов Jamulus), режим подхвата, параметр выбора устройства. Формат: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` См. раздел [Советы и приёмы](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers). |\n"
+"|<nobr> `--clientname` </nobr>| Заголовок окна и имя клиента JACK |\n"

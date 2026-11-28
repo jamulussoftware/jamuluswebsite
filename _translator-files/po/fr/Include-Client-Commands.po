@@ -5,18 +5,19 @@
 # Olivier Humbert <trebmuh@librazik.org>, 2022, 2024, 2026.
 # cosas <f0rhum@free.fr>, 2026.
 # Julien Taverna <jujudusud@gmail.com>, 2026.
+# Nioh <niohiguess@mailfence.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-03-22 12:35+0000\n"
-"Last-Translator: Julien Taverna <jujudusud@gmail.com>\n"
+"PO-Revision-Date: 2026-08-30 08:51+0000\n"
+"Last-Translator: Olivier Humbert <trebmuh@librazik.org>\n"
 "Language-Team: \n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.17-dev\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #. type: Plain text
 #: ../wiki/en/Include-Client-Commands.md:6
@@ -29,21 +30,9 @@ msgid ""
 "|<nobr> `--ctrlmidich` </nobr>| MIDI channel to listen on, Jamulus control + MIDI control number and count of consecutive CC numbers (or Jamulus channels), pick-up mode, device selection option. Format: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` See [Tips & Tricks](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers). |\n"
 "|<nobr> `--clientname` </nobr>| Window title and JACK client name |\n"
 msgstr ""
-
-#~ msgid "`-M` or `--mutestream` Prevent others on a server from hearing what I play"
-#~ msgstr "`-M` ou `--mutestream` Empêcher les autres membres du serveur d'entendre ce que je joue"
-
-#~ msgid "`--mutemyown` Prevent me from hearing what I play in the server mix (headless only)"
-#~ msgstr "`--mutemyown` Me silencer dans mon mixage personnel (mode \"headless\" seulement)"
-
-#~ msgid "`-j` or `--nojackconnect` Disable auto JACK connections"
-#~ msgstr "`-j` ou `--nojackconnect` Désactive l'auto-connexion de JACK"
-
-#~ msgid "`--ctrlmidich` MIDI channel to listen on, Jamulus control + MIDI control number and count of consecutive CC numbers (or Jamulus channels), pick-up mode, device selection option. Format: `channel[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` See [Tips & Tricks](Tips-Tricks-More#using---ctrlmidich-for-midi-controllers)."
-#~ msgstr "`--ctrlmidich` Canal MIDI à écouter, les contrôles de Jamulus + numéro de contrôle MIDI et le décompte de numéros CC consécutifs (ou canaux Jamulus), mode reprise, option de sélection de périphérique. Format : `canal[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` Voir [Trucs et astuces](Tips-Tricks-More#utilisation-de---ctrlmidich-pour-les-contrôleurs-midi)."
-
-#~ msgid "`--clientname` Window title and JACK client name"
-#~ msgstr "`--clientname` Titre de la fenêtre et nom du client JACK"
-
-#~ msgid "`-c` or `--connect` Connect to given server address on startup, format `address[:port]`"
-#~ msgstr "`-c` ou `--connect` Se connecter à l'adresse du serveur donné au démarrage, format `adresse[:port]`"
+"|<nobr> `-M` ou `--mutestream` </nobr>| Empêcher les autres membres du serveur d'entendre ce que je joue |\n"
+"|<nobr> `--mutemyown` </nobr>| Me silencer dans mon mixage personnel (mode \"headless\" seulement) |\n"
+"|<nobr> `-c` ou `--connect` </nobr>| Connecte à une adresse de serveur donnée au démarrage, le format `adresse[:port]`.`-c` se connecte directement, donc le port du serveur doit être déjà accessible depuis votre ordinateur - l'opérateur du serveur pourrait devoir ouvrir le port sur le routeur, le firewall du cloud/groupe de sécurité et/ou le firewall de l'OS. (Sélectionner un serveur depuis la liste du répertoire de l'interface graphique ouvrira les ports pour vous ; `-c` ne le fait pas, que le serveur soit listé ou non) |\n"
+"|<nobr> `-j` ou `--nojackconnect` </nobr>| Désactive l'auto-connexion de JACK |\n"
+"|<nobr> `--ctrlmidich` </nobr>| Canal MIDI à écouter, les contrôles de Jamulus + numéro de contrôle MIDI et le décompte de numéros CC consécutifs (ou canaux Jamulus), mode reprise, option de sélection de périphérique. Format : `canal[;fn[*n]][;pn[*n]][;sn[*n]][;mn[*n]][;on][;u][;dDeviceName]` Voir [Trucs et astuces](Tips-Tricks-More#utilisation-de---ctrlmidich-pour-les-contrôleurs-midi). |\n"
+"|<nobr> `--clientname` </nobr>| Titre de la fenêtre et nom du client JACK |\n"

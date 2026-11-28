@@ -6,15 +6,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-02-03 21:49+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-07-21 20:50+0000\n"
+"Last-Translator: Thai Pangsakulyanont <dtinth@spacet.me>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: th\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: lang
 #: ../wiki/en/Software-Manual.md:1
@@ -242,10 +242,8 @@ msgstr "<figure><img src=\"{% include img/th-screenshots/connection-setup-window
 
 #. type: Plain text
 #: ../wiki/en/Software-Manual.md:86
-#, fuzzy
-#| msgid "The Connection Setup window shows a list of available Servers together with their \"distance\" (in terms of ping time), the number of occupants and the maximum number supported, and the Server's given location.  Permanent Servers (those that have been listed for longer than 24 hours) are shown in bold."
 msgid "The Connection Setup window shows a list of available Servers together with their \"distance\" (in terms of ping time), the number of occupants and the maximum number supported, the Server's given location and the Server's Version.  Permanent Servers (those that have been listed for longer than 24 hours) are shown in bold."
-msgstr "หน้าต่าง Connection Setup จะแสดงรายชื่อเซิร์ฟเวอร์ที่ใช้งานได้ พร้อมกับ \"ระยะทาง\" (ในแง่ของ ping time) จำนวนผู้ใช้งานปัจจุบัน จำนวนผู้ใช้งานสูงสุดที่เซิร์ฟเวอร์รองรับ และตำแหน่งที่ตั้งของเซิร์ฟเวอร์ โดยเซิร์ฟเวอร์ที่อยู่ในรายชื่อนี้มาแล้วนานกว่า 24 ชั่วโมงติดต่อกัน จะแสดงเป็นตัวหนา"
+msgstr "หน้าต่าง Connection Setup จะแสดงรายชื่อเซิร์ฟเวอร์ที่ใช้งานได้ พร้อมกับ \"ระยะทาง\" (วัดจาก ping time) จำนวนผู้ใช้งานในขณะนั้นเทียบกับจำนวนที่รองรับได้สูงสุด ตำแหน่งที่ตั้งของเซิร์ฟเวอร์ และเวอร์ชันของเซิร์ฟเวอร์ โดยเซิร์ฟเวอร์ที่เปิดใช้งานมานานกว่า 24 ชั่วโมง จะแสดงเป็นตัวหนา"
 
 #. type: Plain text
 #: ../wiki/en/Software-Manual.md:88
@@ -439,19 +437,7 @@ msgstr ""
 
 #. type: Plain text
 #: ../wiki/en/Software-Manual.md:178
-#, fuzzy, no-wrap
-#| msgid ""
-#| "* No user sorting<br/>\n"
-#| "This does not take any user details into account when sorting.  It sorts by the order channels join the current server as described further up, with new channels being added to the right-hand end.\n"
-#| "* Sort by Name<br/>\n"
-#| "Sorts by the name someone has chosen in their profile.\n"
-#| "* Sort by Instrument / City<br/>\n"
-#| "Sorts by the instrument or city someone has in their profile, along with their name.\n"
-#| "* Sort by Group<br/>\n"
-#| "Where the fader group feature is in use, this sorts in ascending group number from left to right (and within that, by name), with any ungrouped channels off to the right.\n"
-#| "* Sort by Channel<br/>\n"
-#| "Where Jamulus channel controls (fader, mute, solo, etc) are being controlled by MIDI (see [Using --ctrlmidich for MIDI controllers](Tips-Tricks-More#using-ctrlmidich-for-midi-controllers)), this sorts by the channel number to help ensure a stable sort order that aligns with MIDI hardware controls.\n"
-#| "Note that in Jamulus clients before version 3.12.0, channel numbers are assigned directly by the server. Clients from 3.12.0 onwards manage their own channel number assignments and always assign channel 0 to the local user (provided the server version is at least 3.5.5).\n"
+#, no-wrap
 msgid ""
 "* No user sorting<br/>\n"
 "This does not take any user details into account when sorting.  It sorts by the order channels join the current server as described further up, with new channels being added to the right-hand end.\n"
@@ -474,7 +460,7 @@ msgstr ""
 "* Sort by Group<br/>\n"
 "หากมีการใช้คุณสมบัติการจัดกลุ่มเฟดเดอร์ การเรียงลำดับนี้จะเรียงตามหมายเลขกลุ่มจากน้อยไปมากจากซ้ายไปขวา (และภายในกลุ่มนั้นจะเรียงตามชื่อ) โดยช่องสัญญาณที่ไม่ได้จัดกลุ่มจะอยู่ทางขวาสุด\n"
 "* Sort by Channel<br/>\n"
-"หากมีการตั้งให้สามารถควบคุม Jamulus (fader, mute, solo และอื่นๆ) ด้วย MIDI (ดูที่ [Using --ctrlmidich for MIDI controllers](Tips-Tricks-More#using-ctrlmidich-for-midi-controllers)) การเรียงลำดับนี้จะเรียงตามหมายเลขช่องสัญญาณ เพื่อให้แน่ใจว่าลำดับการเรียงลำดับมีความเสถียรและสอดคล้องกับการควบคุมฮาร์ดแวร์ MIDI\n"
+"หากมีการตั้งให้สามารถควบคุม Jamulus (fader, mute, solo และอื่นๆ) ด้วย MIDI (ดูที่ [MIDI control](#midi-control)) การเรียงลำดับนี้จะเรียงตามหมายเลขช่องสัญญาณ เพื่อให้แน่ใจว่าลำดับการเรียงลำดับมีความเสถียรและสอดคล้องกับการควบคุมฮาร์ดแวร์ MIDI\n"
 "โปรดทราบว่าในไคลเอนต์ Jamulus ก่อนเวอร์ชัน 3.12.0 หมายเลขช่องสัญญาณจะถูกกำหนดโดยเซิร์ฟเวอร์โดยตรง แต่ไคลเอนต์ตั้งแต่เวอร์ชัน 3.12.0 เป็นต้นไป จะจัดการการกำหนดหมายเลขช่องสัญญาณด้วยตัวเอง และจะกำหนดช่องสัญญาณ 0 ให้กับผู้ใช้ท้องถิ่นเสมอ (หากเซิร์ฟเวอร์เป็นเวอร์ชัน 3.5.5 ขึ้นไป)\n"
 
 #. type: Title ###
@@ -858,10 +844,9 @@ msgstr ""
 
 #. type: Plain text
 #: ../wiki/en/Software-Manual.md:344
-#, fuzzy, no-wrap
-#| msgid "<figure><img src=\"{% include img/en-screenshots/settings-profile.inc %}\" style=\"border: 5px solid grey;\" loading=\"lazy\" alt=\"Image of a profile window\"></figure>\n"
+#, no-wrap
 msgid "<figure><img src=\"{% include img/en-screenshots/settings-midi.inc %}\" style=\"border: 5px solid grey;\" loading=\"lazy\" alt=\"Image of MIDI control window\"></figure>\n"
-msgstr "<figure><img src=\"{% include img/th-screenshots/settings-profile.inc %}\" style=\"border: 5px solid grey;\" loading=\"lazy\" alt=\"Image of a profile window\"></figure>\n"
+msgstr "<figure><img src=\"{% include img/th-screenshots/settings-midi.inc %}\" style=\"border: 5px solid grey;\" loading=\"lazy\" alt=\"Image of MIDI control window\"></figure>\n"
 
 #. type: Plain text
 #: ../wiki/en/Software-Manual.md:346

@@ -3,10 +3,11 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Maksim_220 Кабанов <law820314@gmail.com>, 2025.
 # vanapro1 <law820314@gmail.com>, 2025, 2026.
+# Andrei Stepanov <adem4ik@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-02-03 21:56+0000\n"
+"PO-Revision-Date: 2026-08-01 13:27+0000\n"
 "Last-Translator: vanapro1 <law820314@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ru\n"
@@ -14,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.8.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: lang
 #: ../wiki/en/Server-Bandwidth.md:1
@@ -43,7 +44,7 @@ msgstr "Использование полосы пропускания"
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:9
 msgid "{% include breadcrumb.html root=\"More\" branch1=\"Server Administration\" branch1-url=\"Running-a-Server\" %}"
-msgstr "{% include breadcrumb.html root=\"More\" branch1=\"Администрирование сервера\" branch1-url=\"Running-a-Server\" %}"
+msgstr "{% include breadcrumb.html root=\"Ещё\" branch1=\"Администрирование сервера\" branch1-url=\"Running-a-Server\" %}"
 
 #. type: Title ##
 #: ../wiki/en/Server-Bandwidth.md:10
@@ -53,10 +54,8 @@ msgstr "Пропускная способность аудиосистемы"
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:16
-#, fuzzy
-#| msgid "The audio settings have an impact on the required network bandwidth. The table below summarises network requirements with respect to the configuration of: * Channels : stereo/mono * Quality : high/medium/low * Audio buffer duration : 2.67 ms, 5.33 ms, 10.67 ms, 21.33 ms"
 msgid "The audio settings have an impact on the required network bandwidth. The table below summarises network requirements with respect to the configuration of: * Channels : stereo/mono * Quality : max/high/medium/low * Audio buffer duration : 2.67 ms (64 samples), 5.33 ms (128 samples), 10.67 ms (256 samples)"
-msgstr "Настройки звука влияют на требуемую пропускную способность сети. В таблице ниже приведены требования к сети в зависимости от конфигурации: * Каналы: стерео/моно * Качество: высокое/среднее/низкое * Продолжительность звукового буфера: 2,67 мс, 5,33 мс, 10,67 мс, 21,33 мс"
+msgstr "Настройки звука влияют на требуемую пропускную способность сети. В приведенной ниже таблице представлены сетевые требования в зависимости от следующих параметров: * Каналы: стерео/моно * Качество: максимальное/высокое/среднее/низкое * Длительность буфера звука: 2,67 мс (64 отсчёта), 5,33 мс (128 отсчётов), 10,67 мс (256 отсчётов)"
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:21
@@ -65,16 +64,7 @@ msgstr "Со следующими единицами измерения * мс :
 
 #. type: Plain text
 #: ../wiki/en/Server-Bandwidth.md:32
-#, fuzzy, no-wrap
-#| msgid ""
-#| "| Channels  | Quality | Bandwidth (for buffer : 2.67 ms) |  Bandwidth (for buffer : 5.33 ms) | Bandwidth (for buffer : 10.67 ms) | Bandwidth (for buffer : 21.33 ms) |\n"
-#| "| --------- | ------ | -------- | -------- | -------- | -------- |\n"
-#| "| Stereo    | High   | 894 Kbit/s | 657 Kbit/s | 541 Kbit/s | 483 Kbit/s |\n"
-#| "| Stereo    | Medium | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s |\n"
-#| "| Stereo    | Low    | 606 Kbit/s | 372 Kbit/s | 256 Kbit/s | 198 Kbit/s |\n"
-#| "| Mono      | High   | 672 Kbit/s | 444 Kbit/s | 328 Kbit/s | 270 Kbit/s 8|\n"
-#| "| Mono      | Medium | 594 Kbit/s | 366 Kbit/s | 250 Kbit/s | 192 Kbit/s |\n"
-#| "| Mono      | Low    | 534 Kbit/s | 306 Kbit/s | 190 Kbit/s | 132 Kbit/s |\n"
+#, no-wrap
 msgid ""
 "| Channels  | Quality | Bandwidth (for buffer : 2.67 ms) |  Bandwidth (for buffer : 5.33 ms) | Bandwidth (for buffer : 10.67 ms) |\n"
 "| --------- | ------ | -------- | -------- | -------- |\n"
@@ -87,14 +77,16 @@ msgid ""
 "| Mono      | Medium | 600 Kbit/s  | 369 Kbit/s  | 253 Kbit/s  |\n"
 "| Mono      | Low    | 540 Kbit/s  | 309 Kbit/s  | 193 Kbit/s  |\n"
 msgstr ""
-"| Каналы | Качество | Пропускная способность (для буфера : 2,67 мс) | Пропускная способность (для буфера : 5,33 мс) | Пропускная способность (для буфера : 10,67 мс) | Пропускная способность (для буфера : 21,33 мс)|\n"
-"| --------- | ------ | -------- | -------- | -------- | -------- |\n"
-"| Стерео | Высокий | 894 Кбит/с | 657 Кбит/с | 541 Кбит/с | 483 Кбит/с |\n"
-"| Стерео | Среднее | 672 Кбит/с | 444 Кбит/с | 328 Кбит/с | 270 Кбит/с |\n"
-"| Стерео | Низкий | 606 Кбит/с | 372 Кбит/с | 256 Кбит/с | 198 Кбит/с |\n"
-"| Моно | Высокий | 672 Кбит/с | 444 Кбит/с | 328 Кбит/с | 270 Кбит/с 8|\n"
-"| Моно | Средний | 594 Кбит/с | 366 Кбит/с | 250 Кбит/с | 192 Кбит/с |\n"
-"| Моно | Низкий | 534 Кбит/с | 306 Кбит/с | 190 Кбит/с | 132 Кбит/с |\n"
+"| Каналы | Качество | Пропускная способность (для буфера: 2,67 мс) | Пропускная способность (для буфера: 5,33 мс) | Пропускная способность (для буфера: 10,67 мс) |\n"
+"| --------- | ------ | -------- | -------- | -------- |\n"
+"| Стерео    | Макс.    | 2004 Кбит/с | 1770 Кбит/с | 1654 Кбит/с |\n"
+"| Стерео    | Высокое   | 906 Кбит/с  | 729 Кбит/с  | 613 Кбит/с  |\n"
+"| Стерео    | Среднее | 678 Кбит/с  | 447 Кбит/с  | 331 Кбит/с  |\n"
+"| Стерео    | Низкое    | 612 Кбит/с  | 375 Кбит/с  | 259 Кбит/с  |\n"
+"| Моно      | Макс.    | 1236 Кбит/с | 1002 Кбит/с | 886 Кбит/с  |\n"
+"| Моно      | Высокое   | 684 Кбит/с  | 480 Кбит/с  | 364 Кбит/с  |\n"
+"| Моно      | Среднее | 600 Кбит/с  | 369 Кбит/с  | 253 Кбит/с  |\n"
+"| Моно      | Низкое    | 540 Кбит/с  | 309 Кбит/с  | 193 Кбит/с  |\n"
 
 #. type: Title ##
 #: ../wiki/en/Server-Bandwidth.md:33
