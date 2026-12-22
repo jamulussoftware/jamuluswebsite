@@ -1,0 +1,1 @@
+wiki/tr/1-index.md
