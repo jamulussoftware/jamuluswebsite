@@ -1,0 +1,1 @@
+wiki/ja/1-index.md
