@@ -286,6 +286,18 @@ Set server not to record by default when recording is configured.
 
 Recording starts once the first person connects to the Server, and stops when the last person leaves.
 
+Each recording is saved in a new directory named `Jam-` followed by the date and time. If you want a different name, such as your band or song name, type it in the box next to the "New Recording" button. The name will be used for every new recording until you change it.
+
+<figure>
+  <img src="{% include img/en-screenshots/server-recording-session-name.inc %}" loading="lazy" alt="Screenshot of the Server window with a recording session name" style="border: 5px solid grey;">
+</figure>
+
+Accented letters will be replaced with plain letters, and spaces and punctuation with underscores. Names are cut to 100 characters. If the box is empty, `Jam` will be used.
+
+If [JSON-RPC](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md#jamulusserversetrecordingsessionprefix) is enabled, you can set the name using `jamulusserver/setRecordingSessionPrefix`.
+
+**Note:** A Server in GUI mode will remember the name when it restarts. A headless Server won't.
+
 If the Server receives a SIGUSR1 signal during a recording, it will start a new recording in a new directory. SIGUSR2 will toggle recording on/off. If [JSON-RPC](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md) is enabled, you will also be able to manage the server in a way comparable to the GUI. Please see the (experimental) [JSON-RPC documentation on the recorder](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md#jamulusserverstartrecording).
 
 
