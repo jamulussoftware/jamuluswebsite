@@ -292,7 +292,7 @@ Each recording is saved in a new directory named `Jam-` followed by the date and
   <img src="{% include img/en-screenshots/server-recording-session-name.inc %}" loading="lazy" alt="Screenshot of the Server window with a recording session name" style="border: 5px solid grey;">
 </figure>
 
-Accented letters will be replaced with plain letters, and spaces and punctuation with underscores. Names are cut to 100 characters. If the box is empty, `Jam` will be used.
+Latin-1 accented letters will be replaced with plain letters, and other characters with underscores. Names are cut to 100 characters. If the box is empty, `Jam` will be used.
 
 If [JSON-RPC](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md#jamulusserversetrecordingsessionprefix) is enabled, you can set the name using `jamulusserver/setRecordingSessionPrefix`.
 
