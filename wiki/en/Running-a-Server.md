@@ -281,6 +281,9 @@ Recordings are per track in [Audacity](https://www.audacityteam.org/) `.lof` for
 ##### `--norecord`
 Set server not to record by default when recording is configured.
 
+##### `--recordingprefix`
+Set the name at the start of each new recording directory, in place of `Jam`. See [Controlling Recording](#controlling-recording).
+
 
 ### Controlling Recording
 
@@ -296,7 +299,7 @@ Latin-1 accented letters will be replaced with plain letters, and other characte
 
 If [JSON-RPC](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md#jamulusserversetrecordingsessionprefix) is enabled, you can set the name using `jamulusserver/setRecordingSessionPrefix`.
 
-**Note:** A Server in GUI mode will remember the name when it restarts. A headless Server won't.
+**Note:** A Server in GUI mode will remember the name when it restarts. A headless Server will use the name set with `--recordingprefix`.
 
 If the Server receives a SIGUSR1 signal during a recording, it will start a new recording in a new directory. SIGUSR2 will toggle recording on/off. If [JSON-RPC](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md) is enabled, you will also be able to manage the server in a way comparable to the GUI. Please see the (experimental) [JSON-RPC documentation on the recorder](https://github.com/jamulussoftware/jamulus/blob/main/docs/JSON-RPC.md#jamulusserverstartrecording).
 
