@@ -11,6 +11,7 @@
 |<nobr> `-P` or `--delaypan`</nobr>| start with delay panning enabled |
 |<nobr> `-R` or `--recording`</nobr>| set server recording directory; server will record when a session is active by default |
 |<nobr> `--norecord`</nobr>| set server not to record by default when recording is configured |
+|<nobr> `--recordingprefix`</nobr>| set the name at the start of each new recording directory, in place of `Jam` |
 |<nobr> `--noraw`</nobr>| disable raw audio |
 |<nobr> `-s` or `--server`</nobr>| start Server |
 |<nobr> `--serverbindip`</nobr>| IP address the Server will bind to (rather than all) |
