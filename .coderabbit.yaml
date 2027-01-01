@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-GB
+inheritance: true # Inherits Org UI base; change to false if you want full standalone control
+tone_instructions: You must talk extremely concisely and human like to not upset maintainers who dislike AI.
+
+reviews:
+  profile: quiet
+  high_level_summary: false
+  sequence_diagrams: false # Quieter for maintainers who dislike AI
+  in_progress_fortune: false
+  auto_review:
+    drafts: false
+    base_branches:
+      - "^release$"
+      - "^next-release$"
+    ignore_usernames:
+      - "weblate"
+    ignore_title_keywords:
+      - "Translations update from Hosted Weblate"
+  path_filters:
+    - "!_site/**"
+    - "!.sass-cache/**"
+    - "!.jekyll-cache/**"
+    - "!vendor/**"
+  path_instructions:
+    - path: "_config.yml"
+      instructions: |
+        Flag breaking URL/baseurl changes, unsupported GitHub Pages plugins,
+        collection/permalink regressions, and YAML syntax errors.
+    - path: "**/*.{md,markdown,html}"
+      instructions: |
+        Check Jekyll front matter, Liquid tags, internal links, and placeholders ({{...}}).
+        Keep feedback terse; do not rewrite contributor prose.
+    - path: "{_data,translations,_i18n}/**/*.{yml,yaml,json,po}"
+      instructions: |
+        Check only syntax, escaping, and interpolation placeholders. Skip style/prose nitpicks.
+  labeling_instructions:
+    - label: "KB entry"
+      instructions: "Apply if the PR adds or modifies a Knowledge Base entry."
+    - label: "dependencies"
+      instructions: "Apply if the PR modifies dependencies in _config.yml or Gemfile."
+    - label: "release process"
+      instructions: "Apply if the PR modifies the Jamulus Release Process documentation."
+    - label: "ruby"
+      instructions: "Apply if the PR modifies Ruby code."
+    - label: "tooling"
+      instructions: "Apply if the PR modifies tools rather than website content."
+    - label: "translation"
+      instructions: "Apply if the PR comes from Weblate or primarily updates translation files."
+
+chat:
+  art: false
